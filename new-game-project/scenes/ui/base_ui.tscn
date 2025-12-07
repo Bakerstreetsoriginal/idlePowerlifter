@@ -1,0 +1,52 @@
+[gd_scene load_steps=5 format=3 uid="uid://cicip8q42518j"]
+
+[ext_resource type="Script" uid="uid://b2tl8n76m0i4m" path="res://scenes/ui/base_ui.gd" id="1_feh3q"]
+[ext_resource type="PackedScene" uid="uid://bt52805rbjk4v" path="res://scenes/ui/xp_bars.tscn" id="2_nn855"]
+
+[sub_resource type="SystemFont" id="SystemFont_feh3q"]
+subpixel_positioning = 0
+
+[sub_resource type="LabelSettings" id="LabelSettings_1oxlo"]
+font = SubResource("SystemFont_feh3q")
+font_size = 36
+font_color = Color(0.0056611504, 0.0056611514, 0.00566115, 1)
+outline_size = 2
+
+[node name="base_UI" type="CanvasLayer"]
+script = ExtResource("1_feh3q")
+
+[node name="CurrentExercise" type="Label" parent="."]
+offset_left = 405.0
+offset_top = 447.0
+offset_right = 683.0
+offset_bottom = 490.0
+text = "Currently "
+label_settings = SubResource("LabelSettings_1oxlo")
+
+[node name="SBDButtons" type="HBoxContainer" parent="."]
+offset_left = 389.0
+offset_top = 498.0
+offset_right = 708.0
+offset_bottom = 578.0
+theme_override_constants/separation = 27
+
+[node name="SquatButton" type="Button" parent="SBDButtons"]
+custom_minimum_size = Vector2(80, 20)
+layout_mode = 2
+text = "S"
+
+[node name="BenchButton" type="Button" parent="SBDButtons"]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+text = "B"
+
+[node name="DeadliftButton" type="Button" parent="SBDButtons"]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+text = "D"
+
+[node name="XP_Bars" parent="." instance=ExtResource("2_nn855")]
+
+[connection signal="pressed" from="SBDButtons/SquatButton" to="." method="_on_squat_button_pressed"]
+[connection signal="pressed" from="SBDButtons/BenchButton" to="." method="_on_bench_button_pressed"]
+[connection signal="pressed" from="SBDButtons/DeadliftButton" to="." method="_on_deadlift_button_pressed"]

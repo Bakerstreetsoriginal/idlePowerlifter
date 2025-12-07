@@ -1,0 +1,58 @@
+[gd_scene load_steps=2 format=3 uid="uid://bt52805rbjk4v"]
+
+[ext_resource type="Script" uid="uid://b6nkxwwoyw05x" path="res://scenes/ui/xp_bars.gd" id="1_o654g"]
+
+[node name="XP_Bars" type="CanvasLayer"]
+script = ExtResource("1_o654g")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+offset_left = 398.0
+offset_top = 1.0
+offset_right = 438.0
+offset_bottom = 90.0
+
+[node name="SquatContainer" type="VBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/SquatContainer"]
+layout_mode = 2
+
+[node name="Label_Purpose" type="Label" parent="VBoxContainer/SquatContainer/HBoxContainer"]
+layout_mode = 2
+
+[node name="LevelLabel" type="Label" parent="VBoxContainer/SquatContainer/HBoxContainer"]
+layout_mode = 2
+
+[node name="SquatBar" type="ProgressBar" parent="VBoxContainer/SquatContainer"]
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+
+[node name="BenchContainer" type="VBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/BenchContainer"]
+layout_mode = 2
+
+[node name="Label_Purpose" type="Label" parent="VBoxContainer/BenchContainer/HBoxContainer"]
+layout_mode = 2
+
+[node name="LevelLabel" type="Label" parent="VBoxContainer/BenchContainer/HBoxContainer"]
+layout_mode = 2
+
+[node name="BenchBar" type="ProgressBar" parent="VBoxContainer/BenchContainer"]
+layout_mode = 2
+
+[node name="DeadliftContainer" type="VBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/DeadliftContainer"]
+layout_mode = 2
+
+[node name="Label_Purpose" type="Label" parent="VBoxContainer/DeadliftContainer/HBoxContainer"]
+layout_mode = 2
+
+[node name="LevelLabel" type="Label" parent="VBoxContainer/DeadliftContainer/HBoxContainer"]
+layout_mode = 2
+
+[node name="DeadliftBar" type="ProgressBar" parent="VBoxContainer/DeadliftContainer"]
+layout_mode = 2
