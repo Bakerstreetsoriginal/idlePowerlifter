@@ -1,4 +1,4 @@
-[gd_scene load_steps=5 format=3 uid="uid://cicip8q42518j"]
+[gd_scene load_steps=5 format=3 uid="uid://cdsb4lwlbh56b"]
 
 [ext_resource type="Script" uid="uid://b2tl8n76m0i4m" path="res://scenes/ui/base_ui.gd" id="1_feh3q"]
 [ext_resource type="PackedScene" uid="uid://bt52805rbjk4v" path="res://scenes/ui/xp_bars.tscn" id="2_nn855"]
@@ -16,17 +16,17 @@ outline_size = 2
 script = ExtResource("1_feh3q")
 
 [node name="CurrentExercise" type="Label" parent="."]
-offset_left = 405.0
+offset_left = 457.0
 offset_top = 447.0
-offset_right = 683.0
-offset_bottom = 490.0
+offset_right = 735.0
+offset_bottom = 497.0
 text = "Currently "
 label_settings = SubResource("LabelSettings_1oxlo")
 
 [node name="SBDButtons" type="HBoxContainer" parent="."]
-offset_left = 389.0
+offset_left = 441.0
 offset_top = 498.0
-offset_right = 708.0
+offset_right = 760.0
 offset_bottom = 578.0
 theme_override_constants/separation = 27
 

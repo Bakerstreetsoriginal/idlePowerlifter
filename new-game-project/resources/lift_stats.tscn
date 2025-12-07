@@ -1,6 +1,0 @@
-[gd_scene load_steps=2 format=3 uid="uid://dhwhl6p36fvsc"]
-
-[ext_resource type="Script" uid="uid://dl5rp6h76kmd8" path="res://resources/lift_stats.gd" id="1_7pynp"]
-
-[node name="LiftStats" type="Node"]
-script = ExtResource("1_7pynp")

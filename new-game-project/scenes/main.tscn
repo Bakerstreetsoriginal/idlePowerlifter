@@ -1,8 +1,8 @@
-[gd_scene load_steps=5 format=3 uid="uid://cd6xi2pyery32"]
+[gd_scene load_steps=5 format=3 uid="uid://c1sddqlensbga"]
 
-[ext_resource type="Script" uid="uid://btd5ts484fbg5" path="res://scenes/main.gd" id="1_0wfyh"]
+[ext_resource type="Script" path="res://scenes/main.gd" id="1_0wfyh"]
 [ext_resource type="Texture2D" uid="uid://brw8scqs82vpl" path="res://assets/background/e1aIHsNRRE6WPTZI2i7zjw.webp" id="1_o5qli"]
-[ext_resource type="PackedScene" uid="uid://cicip8q42518j" path="res://scenes/ui/base_ui.tscn" id="2_sugp2"]
+[ext_resource type="PackedScene" uid="uid://cdsb4lwlbh56b" path="res://scenes/ui/base_ui.tscn" id="2_sugp2"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0wfyh"]
 size = Vector2(1184, 671)

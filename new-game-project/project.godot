@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="IdlePowerlifter"
-run/main_scene="uid://cd6xi2pyery32"
+run/main_scene="uid://c1sddqlensbga"
 config/features=PackedStringArray("4.5", "Mobile")
 config/icon="res://icon.svg"
 

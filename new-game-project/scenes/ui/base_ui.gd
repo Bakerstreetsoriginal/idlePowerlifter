@@ -1,9 +1,6 @@
 extends CanvasLayer
 
 @onready var label := $CurrentExercise
-@onready var button_s := $Buttons/SquatButton
-@onready var button_b := $Buttons/BenchButton
-@onready var button_d := $Buttons/DeadliftButton
 
 func _ready():
 	update_label()

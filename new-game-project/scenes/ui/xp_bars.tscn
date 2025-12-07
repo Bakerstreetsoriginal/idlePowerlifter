@@ -1,6 +1,6 @@
 [gd_scene load_steps=2 format=3 uid="uid://bt52805rbjk4v"]
 
-[ext_resource type="Script" uid="uid://b6nkxwwoyw05x" path="res://scenes/ui/xp_bars.gd" id="1_o654g"]
+[ext_resource type="Script" path="res://scenes/ui/xp_bars.gd" id="1_o654g"]
 
 [node name="XP_Bars" type="CanvasLayer"]
 script = ExtResource("1_o654g")
